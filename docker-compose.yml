@@ -1,0 +1,13 @@
+services:
+  app:
+    build: .
+
+    container_name: python-web-app-hw3
+
+    ports:
+      - "3000:3000"
+
+    volumes:
+      - ./storage:/app/storage
+
+    restart: always
